@@ -30,7 +30,7 @@
     "editor.defaultFormatter": "ms-dotnettools.csharp"
   },
 
-  "dotnet.defaultSolution": "Kentico.Xperience.MiniProfiler.sln",
+  "dotnet.defaultSolution": "Kentico.Xperience.MiniProfiler.slnx",
 
   "[aspnetcorerazor]": {
     "editor.defaultFormatter": "ms-dotnettools.csharp"
