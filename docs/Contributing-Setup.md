@@ -6,16 +6,10 @@ The requirements to setup, develop, and build this project are listed below.
 
 ### .NET Runtime
 
-.NET SDK 8.0 or newer
+.NET SDK 10.0 or newer
 
-- <https://dotnet.microsoft.com/en-us/download/dotnet/8.0>
+- <https://dotnet.microsoft.com/en-us/download/dotnet/10.0>
 - See `global.json` file for specific SDK requirements
-
-### Node.js Runtime
-
-- [Node.js](https://nodejs.org/en/download) 20.10.0 or newer
-- [NVM for Windows](https://github.com/coreybutler/nvm-windows) to manage multiple installed versions of Node.js
-- See `engines` in the solution `package.json` for specific version requirements
 
 ### C# Editor
 
