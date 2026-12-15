@@ -14,7 +14,7 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Kentico.Xperience.MiniProfi
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "examples", "examples", "{FC37096B-F56A-4E83-8821-7AC35D6833F5}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DancingGoat", "examples\DancingGoat\DancingGoat.csproj", "{C5F8676E-3AA4-487B-8057-7AAA4CDA11FC}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Kentico.Xperience.MiniProfiler.Sample", "examples\Kentico.Xperience.MiniProfiler.Sample\Kentico.Xperience.MiniProfiler.Sample.csproj", "{C5F8676E-3AA4-487B-8057-7AAA4CDA11FC}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{C3468365-1B33-4955-AF03-813CFBFE145A}"
 	ProjectSection(SolutionItems) = preProject

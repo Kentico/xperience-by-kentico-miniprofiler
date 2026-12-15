@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "Kentico.Xperience.MiniProfiler.Sample": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "applicationUrl": "http://localhost:32691",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      }
+    }
+  }
+}

@@ -39,10 +39,20 @@ SQL Server 2019 or newer compatible database
 
 ### Database Setup
 
-Running the sample project requires creating a new Xperience by Kentico database using the included template.
+The sample project in `./examples/Kentico.Xperience.MiniProfiler.Sample` is a minimal Xperience by Kentico site.
+Its home page runs a few Xperience queries, so the MiniProfiler badge shows their SQL.
 
-Change directory in your console to `./examples/DancingGoat` and follow the instructions in the Xperience
-documentation on [creating a new database](https://docs.xperience.io/xp26/developers-and-admins/installation#Installation-CreatetheprojectdatabaseCreateProjectDatabase).
+1. In `./examples/Kentico.Xperience.MiniProfiler.Sample`, create an empty Xperience by Kentico database
+   (see [creating a new database](https://docs.kentico.com/documentation/developers-and-admins/installation)):
+
+   ```powershell
+   dotnet tool restore
+   dotnet kentico-xperience-dbmanager -- -s <server> -d <database> -a <admin password> --hash-string-salt sal --license-file <license file>
+   ```
+
+   The command writes the connection string into `appsettings.json`; do not commit it.
+
+1. Run the sample with `dotnet run` and open <http://localhost:32691>.
 
 ## Development Workflow
 

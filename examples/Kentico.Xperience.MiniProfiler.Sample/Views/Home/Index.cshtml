@@ -1,0 +1,37 @@
+@model HomeViewModel
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>MiniProfiler sample</title>
+</head>
+<body>
+    <h1>MiniProfiler sample</h1>
+    <p>This page runs three Xperience queries. Open the MiniProfiler badge to see their SQL.</p>
+
+    <h2>Users</h2>
+    <ul id="users">
+        @foreach (var name in Model.UserNames)
+        {
+            <li>@name</li>
+        }
+    </ul>
+
+    <h2>Languages</h2>
+    <ul id="languages">
+        @foreach (var name in Model.LanguageNames)
+        {
+            <li>@name</li>
+        }
+    </ul>
+
+    <h2>Channels</h2>
+    <ul id="channels">
+        @foreach (var name in Model.ChannelNames)
+        {
+            <li>@name</li>
+        }
+    </ul>
+</body>
+</html>
