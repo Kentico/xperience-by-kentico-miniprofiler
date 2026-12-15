@@ -1,6 +1,6 @@
 using CMS.ContentEngine;
 using CMS.DataEngine;
-using CMS.Membership;
+using CMS.Modules;
 
 using Kentico.Xperience.MiniProfiler.Sample.Models;
 
@@ -12,15 +12,15 @@ namespace Kentico.Xperience.MiniProfiler.Sample.Controllers;
 /// Runs a few Xperience queries, so MiniProfiler has SQL timings to show.
 /// </summary>
 public sealed class HomeController(
-    IInfoProvider<UserInfo> userInfoProvider,
+    IInfoProvider<ResourceInfo> resourceInfoProvider,
     IInfoProvider<ContentLanguageInfo> contentLanguageInfoProvider,
     IInfoProvider<ChannelInfo> channelInfoProvider) : Controller
 {
     public async Task<IActionResult> Index(CancellationToken cancellationToken)
     {
-        var users = await userInfoProvider.Get()
-            .Columns(nameof(UserInfo.UserName))
-            .OrderBy(nameof(UserInfo.UserName))
+        var modules = await resourceInfoProvider.Get()
+            .Columns(nameof(ResourceInfo.ResourceName))
+            .OrderBy(nameof(ResourceInfo.ResourceName))
             .GetEnumerableTypedResultAsync(cancellationToken: cancellationToken);
 
         var languages = await contentLanguageInfoProvider.Get()
@@ -34,7 +34,7 @@ public sealed class HomeController(
             .GetEnumerableTypedResultAsync(cancellationToken: cancellationToken);
 
         return View(new HomeViewModel(
-            [.. users.Select(user => user.UserName)],
+            [.. modules.Select(module => module.ResourceName)],
             [.. languages.Select(language => language.ContentLanguageName)],
             [.. channels.Select(channel => channel.ChannelName)]));
     }

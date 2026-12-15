@@ -4,6 +4,6 @@ namespace Kentico.Xperience.MiniProfiler.Sample.Models;
 /// Results of the queries the home page runs.
 /// </summary>
 public sealed record HomeViewModel(
-    IReadOnlyList<string> UserNames,
+    IReadOnlyList<string> ModuleNames,
     IReadOnlyList<string> LanguageNames,
     IReadOnlyList<string> ChannelNames);
