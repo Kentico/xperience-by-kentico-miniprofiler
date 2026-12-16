@@ -9,7 +9,7 @@ on:
       - "**.csproj"
       - "**.props"
       - "**.targets"
-      - "**.sln"
+      - "**.slnx"
   pull_request:
     branches: [main]
     paths:
@@ -21,7 +21,7 @@ on:
       - "**.csproj"
       - "**.props"
       - "**.targets"
-      - "**.sln"
+      - "**.slnx"
 
 jobs:
   build_and_test:

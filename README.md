@@ -16,6 +16,7 @@ This integration enables you to use [MiniProfiler](https://miniprofiler.com/) wh
 
 | Xperience Version | Library Version |
 | ----------------- | --------------- |
+| >= 32.0.0         | 4.0.0           |
 | >= 31.0.0         | 3.0.0           |
 | >= 30.5.1         | 2.1.0           |
 | >= 29.5.3         | 2.0.1           |
@@ -24,7 +25,7 @@ This integration enables you to use [MiniProfiler](https://miniprofiler.com/) wh
 
 ### Dependencies
 
-- [ASP.NET Core 8.0](https://dotnet.microsoft.com/en-us/download)
+- [ASP.NET Core 10.0](https://dotnet.microsoft.com/en-us/download)
 - [Xperience by Kentico](https://docs.xperience.io/xp/changelog)
 - [MiniProfiler](https://miniprofiler.com/)
 
